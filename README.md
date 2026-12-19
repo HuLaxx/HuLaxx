@@ -1,12 +1,13 @@
 <div align="center">
 
-<a href="https://portfolio.hulax.uk/constellation" title="Explore the engineering constellation"><img src="./assets/rahul-hero.svg" width="100%" alt="Rahul Khanke — Data engineering, AI/ML and the project constellation" /></a>
+<a href="https://portfolio.hulax.uk/" title="Open my portfolio"><img src="./assets/rahul-hero.svg" width="100%" alt="Rahul Khanke — Data Engineer, AI and ML" /></a>
 
 ### Data & ML Engineer · Python · SQL · Applied AI
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=78DDFF&center=true&vCenter=true&width=700&height=44&lines=Building+production-minded+AI+systems;Turning+complex+data+into+clear+decisions;From+data+pipelines+to+beautiful+interfaces" alt="Animated introduction" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=78DDFF&center=true&vCenter=true&width=700&height=44&lines=Building+production-minded+AI+systems;Turning+complex+data+into+clear+decisions;From+data+pipelines+to+beautiful+interfaces" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=0E7490&center=true&vCenter=true&width=700&height=44&lines=Building+production-minded+AI+systems;Turning+complex+data+into+clear+decisions;From+data+pipelines+to+beautiful+interfaces" alt="Building production-minded AI systems. Turning complex data into clear decisions. From data pipelines to beautiful interfaces." />
+</picture>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20my%20work-172554?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio.hulax.uk/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahulkhanke/)
@@ -14,7 +15,7 @@
 
 </div>
 
-**[ABOUT](#-about-me)** &nbsp; · &nbsp; **[APPROACH](#-engineering-approach)** &nbsp; · &nbsp; **[CONSTELLATION](#-living-project-constellation)** &nbsp; · &nbsp; **[PROJECTS](#-featured-projects)** &nbsp; · &nbsp; **[LAB](#-beyond-the-constellation)** &nbsp; · &nbsp; **[CONNECT](#lets-build-something-meaningful)**
+**[ABOUT](#-about-me)** &nbsp; · &nbsp; **[APPROACH](#-engineering-approach)** &nbsp; · &nbsp; **[CONSTELLATION](#-living-project-constellation)** &nbsp; · &nbsp; **[PROJECTS](#-featured-projects)** &nbsp; · &nbsp; **[LAB](#%EF%B8%8F-beyond-the-constellation)** &nbsp; · &nbsp; **[CONNECT](#lets-build-something-meaningful)**
 
 ---
 
@@ -44,7 +45,7 @@ I value **clarity over hype**: what works, what is experimental and what still n
 
 <div align="center">
 
-<a href="https://portfolio.hulax.uk/constellation" title="Explore the projects and their shared engineering systems">
+<a href="https://portfolio.hulax.uk/#projects" title="Open the project case studies">
   <img src="https://raw.githubusercontent.com/HuLaxx/HuLaxx/output/project-constellation.svg" width="100%" alt="Animated map of four projects connected through AI, data engineering, optimization and product design" />
 </a>
 
@@ -52,7 +53,7 @@ I value **clarity over hype**: what works, what is experimental and what still n
 
 The connections tell the story: **streaming data → intelligent decisions → trustworthy services → human-centered experiences**.
 
-**[Explore the interactive constellation](https://portfolio.hulax.uk/constellation)** · [View its source](https://github.com/HuLaxx/my-portfolio/tree/master/src/app/constellation)
+**[Read the project case studies](https://portfolio.hulax.uk/#projects)** · [See how the map is generated](scripts/render_constellation.py)
 
 <sub>Living visual: a daily GitHub Action is configured to refresh the project signals from public repository metadata. Dates show real repository updates, not simulated activity.</sub>
 
@@ -100,9 +101,9 @@ The connections tell the story: **streaming data → intelligent decisions → t
 <td width="50%" valign="top">
   <sub>05 / CREATIVE ENGINEERING</sub>
   <h3>🌐 <a href="https://github.com/HuLaxx/my-portfolio">Interactive Portfolio</a></h3>
-  <p>A personal digital experience featuring 3D visuals, expressive motion, AI-assisted interaction and detailed project case studies.</p>
+  <p>A personal site with a 3D crystal that steps aside while you read, seasonal themes, an AI assistant and detailed project case studies.</p>
   <p><code>Next.js</code> <code>React</code> <code>Three.js</code></p>
-  <a href="https://github.com/HuLaxx/my-portfolio">Source code</a> · <a href="https://portfolio.hulax.uk/">Visit portfolio ↗</a> · <a href="https://portfolio.hulax.uk/studio">Behind the build ↗</a>
+  <a href="https://github.com/HuLaxx/my-portfolio">Source code</a> · <a href="https://portfolio.hulax.uk/">Visit portfolio ↗</a>
 </td>
 <td width="50%" valign="top">
   <sub>06 / PRODUCT FOUNDATIONS</sub>
@@ -151,30 +152,43 @@ Every skill below links to the code that uses it, with a status that says how fa
 
 **Used professionally:** Python, SQL and data pipelines throughout; Azure at Accenture; AWS and Databricks in my data engineering roles. Details are on [LinkedIn](https://www.linkedin.com/in/rahulkhanke/).
 
-| Skill | Where it's proven | Evidence | Status |
-| --- | --- | --- | --- |
-| **Apache Spark / PySpark** | FleetFlow: [lakehouse silver job](https://github.com/HuLaxx/FleetFlow/blob/main/data-engineering/lakehouse/spark_job.py) with strict schemas, window dedupe and idempotent partition overwrite; [GPS batch job](https://github.com/HuLaxx/FleetFlow/tree/main/data-engineering/spark) | 148,506 rows in 10.6 s cold, 2.5 s idempotent re-run; Spark integration tests in [CI](https://github.com/HuLaxx/FleetFlow/blob/main/.github/workflows/lakehouse.yml) | ✅ CI-verified |
-| **dbt (Snowflake-compatible SQL)** | FleetFlow: [delivery star schema](https://github.com/HuLaxx/FleetFlow/tree/main/data-engineering/dbt_warehouse) with an incremental fact; [PostGIS GPS and KPI marts](https://github.com/HuLaxx/FleetFlow/tree/main/data-engineering/dbt) | All 38 dbt nodes (models and tests) pass on full and incremental builds; silver and gold row counts reconcile; PostGIS marts built and asserted in CI | ✅ CI-verified |
-| **Data quality & contracts** | FleetFlow: [quality gate](https://github.com/HuLaxx/FleetFlow/blob/main/data-engineering/lakehouse/quality.py) with contracts, quarantine and dedupe; fail-closed Parquet reconciliation | 143k rows/s; 83% test coverage on the lakehouse package | ✅ CI-verified |
-| **Streaming (Kafka)** | GraphGuard: [Kafka → Neo4j ingestion](https://github.com/HuLaxx/GraphGuard/blob/main/data-eng/consumers/graph_builder.py) with Avro and at-least-once recovery; Sentinance: [durable Kafka → PostgreSQL price sink](https://github.com/HuLaxx/Sentinance/blob/main/apps/api/durable_price_ingestion.py) with replay tests; FleetFlow: GPS events Kafka → Parquet → dbt | Integration tests against real brokers in each repo's CI | ✅ CI-verified |
-| **Spark Structured Streaming** | FleetFlow: [Kafka GPS events → validated, de-duplicated Parquet](https://github.com/HuLaxx/FleetFlow/blob/main/data-engineering/streaming/gps_structured_stream.py) with a 10-minute watermark and exactly-once file sink | Real-broker test: duplicates, late events and replays dropped, idempotent re-run; **15,414 events/s** on 200,000 synthetic events | ✅ CI-verified |
-| **Apache Airflow** | FleetFlow: [DAGs](https://github.com/HuLaxx/FleetFlow/tree/main/data-engineering/airflow/dags) for GPS replay, forecasting and the lakehouse | DAGs parsed by real Apache Airflow 2.8.2; GPS pipeline executed with `airflow dags test` and its output checked | ✅ CI-verified |
-| **Terraform (AWS + Azure)** | FleetFlow: [AWS analytics and lakehouse](https://github.com/HuLaxx/FleetFlow/tree/main/infra/terraform), [Azure API hosting](https://github.com/HuLaxx/FleetFlow/tree/main/infra/azure), [Azure lakehouse](https://github.com/HuLaxx/FleetFlow/tree/main/infra/azure-lakehouse) (ADLS Gen2, Databricks, Key Vault) | `fmt` and `validate` for every module in CI; never applied, to avoid cloud cost | ✅ Validated |
-| **CI/CD (GitHub Actions)** | All four repos: tests, benchmarks and evidence on every pull request | Passing CI on `main` in all four repos | ✅ CI-verified |
-| **ML models & explainability** | GraphGuard: [point-in-time ML baselines](https://github.com/HuLaxx/GraphGuard/tree/main/ml) and [SHAP explanations](https://github.com/HuLaxx/GraphGuard/blob/main/ml/explainability/shap_analysis.py) | Seeded synthetic baselines and SHAP latency (p50/p95) measured in CI | ✅ CI-verified |
-| **Model calibration & drift** | GraphGuard: [calibration and drift checks](https://github.com/HuLaxx/GraphGuard/blob/main/tests/unit/test_synthetic_calibration_drift.py) | Synthetic calibration/drift suite passed on its PR | ✅ CI-verified |
-| **Graph data (Neo4j)** | GraphGuard: [transaction graph builder](https://github.com/HuLaxx/GraphGuard/blob/main/data-eng/consumers/graph_builder.py) | Tested against a real Neo4j service in CI | ✅ CI-verified |
-| **Time-series & forecasting** | FleetFlow: chronological demand baselines on a held-out final week; [BCPD](https://github.com/HuLaxx/BCPD): Bayesian change-point detection (MSc dissertation topic) with signal-quality gates | Holdout evaluation and negative data tests in CI; BCPD quality gates pass | ✅ CI-verified |
-| **Browser end-to-end testing** | GraphGuard analyst review, FleetFlow live tracking and Sentinance pages in real Chromium | Playwright/Chromium jobs in CI | ✅ CI-verified |
-| **Docker** | Sentinance: [API and web images](https://github.com/HuLaxx/Sentinance/tree/main/apps) | Both images build in CI on every pull request | ✅ CI-verified |
-| **Databricks** | FleetFlow: [Asset Bundle](https://github.com/HuLaxx/FleetFlow/blob/main/data-engineering/databricks/databricks.yml) and a [Databricks entry point](https://github.com/HuLaxx/FleetFlow/blob/main/data-engineering/spark/fleetflow_databricks.py) | Same Spark code tested in CI; not deployed (needs a Databricks workspace) | 🟡 In code |
-| **MLflow model registry & release gate** | GraphGuard: [registry gate](https://github.com/HuLaxx/GraphGuard/blob/main/ml/registry/release_gate.py) with a [metric policy](https://github.com/HuLaxx/GraphGuard/blob/main/ml/registry/release_policy.json) | Clean model promoted to `champion` (PR-AUC 0.765); a model trained on shuffled labels is rejected (PR-AUC 0.138) and champion stays put | ✅ CI-verified |
-| **RAG & vector search (Qdrant)** | Sentinance: [RAG service](https://github.com/HuLaxx/Sentinance/blob/main/apps/api/rag_service.py) and [retrieval evaluation](https://github.com/HuLaxx/Sentinance/blob/main/docs/RAG_RETRIEVAL_EVAL.md) | Real Qdrant, labelled synthetic corpus: recall@5 **0.979**, MRR **0.979** vs BM25 0.896 / 0.755; p95 search 13.5 ms; CI fails below 0.90 | ✅ CI-verified |
-| **LLM agents (LangGraph)** | Sentinance: [market agent](https://github.com/HuLaxx/Sentinance/blob/main/apps/api/agent.py) and [evidence agent](https://github.com/HuLaxx/Sentinance/blob/main/apps/api/evidence_agent.py) built on LangGraph `StateGraph` | Deterministic 17-prompt golden test of tool use and refusals, plus provider-failure tests, in CI; no scored LLM-quality evaluation yet (needs a paid LLM API key) | 🟡 In code |
-| **Kubernetes** | FleetFlow: [base manifests](https://github.com/HuLaxx/FleetFlow/tree/main/k8s/base) deployed via a [kind overlay](https://github.com/HuLaxx/FleetFlow/tree/main/k8s/overlays/kind-ci) with PostGIS and Kafka | Real cluster in CI: readiness through the Service, security headers, non-root read-only pods, self-healing after a pod is deleted | ✅ CI-verified |
-| **Pipeline observability** | FleetFlow: [run metrics, dbt source-freshness SLAs and Prometheus alerts](https://github.com/HuLaxx/FleetFlow/tree/main/data-engineering/observability) | Alert rules unit-tested with `promtool`; a stale → alert → recovered scenario runs against real dbt and Prometheus in CI | ✅ CI-verified |
+#### Data engineering
 
-<sub>✅ verified by an automated run · 🟡 in the code, automated proof in progress. This table is updated as each project improvement is merged.</sub>
+| Skill | Where it's built | What proves it |
+| --- | --- | --- |
+| ✅ **Apache Spark / PySpark**<br><sub>CI-verified</sub> | FleetFlow: [lakehouse silver job](https://github.com/HuLaxx/FleetFlow/blob/main/data-engineering/lakehouse/spark_job.py) with strict schemas, window dedupe and idempotent partition overwrite; [GPS batch job](https://github.com/HuLaxx/FleetFlow/tree/main/data-engineering/spark) | 148,506 rows in 10.6 s cold, 2.5 s idempotent re-run; Spark integration tests in [CI](https://github.com/HuLaxx/FleetFlow/blob/main/.github/workflows/lakehouse.yml) |
+| ✅ **dbt (Snowflake-compatible SQL)**<br><sub>CI-verified</sub> | FleetFlow: [delivery star schema](https://github.com/HuLaxx/FleetFlow/tree/main/data-engineering/dbt_warehouse) with an incremental fact; [PostGIS GPS and KPI marts](https://github.com/HuLaxx/FleetFlow/tree/main/data-engineering/dbt) | All 38 dbt nodes (models and tests) pass on full and incremental builds; silver and gold row counts reconcile; PostGIS marts built and asserted in CI |
+| ✅ **Data quality & contracts**<br><sub>CI-verified</sub> | FleetFlow: [quality gate](https://github.com/HuLaxx/FleetFlow/blob/main/data-engineering/lakehouse/quality.py) with contracts, quarantine and dedupe; fail-closed Parquet reconciliation | 143k rows/s; 83% test coverage on the lakehouse package |
+| ✅ **Streaming (Kafka)**<br><sub>CI-verified</sub> | GraphGuard: [Kafka → Neo4j ingestion](https://github.com/HuLaxx/GraphGuard/blob/main/data-eng/consumers/graph_builder.py) with Avro and at-least-once recovery; Sentinance: [durable Kafka → PostgreSQL price sink](https://github.com/HuLaxx/Sentinance/blob/main/apps/api/durable_price_ingestion.py) with replay tests; FleetFlow: GPS events Kafka → Parquet → dbt | Integration tests against real brokers in each repo's CI |
+| ✅ **Spark Structured Streaming**<br><sub>CI-verified</sub> | FleetFlow: [Kafka GPS events → validated, de-duplicated Parquet](https://github.com/HuLaxx/FleetFlow/blob/main/data-engineering/streaming/gps_structured_stream.py) with a 10-minute watermark and exactly-once file sink | Real-broker test: duplicates, late events and replays dropped, idempotent re-run; **15,414 events/s** on 200,000 synthetic events |
+| ✅ **Apache Airflow**<br><sub>CI-verified</sub> | FleetFlow: [DAGs](https://github.com/HuLaxx/FleetFlow/tree/main/data-engineering/airflow/dags) for GPS replay, forecasting and the lakehouse | DAGs parsed by real Apache Airflow 2.8.2; GPS pipeline executed with `airflow dags test` and its output checked |
+| ✅ **Graph data (Neo4j)**<br><sub>CI-verified</sub> | GraphGuard: [transaction graph builder](https://github.com/HuLaxx/GraphGuard/blob/main/data-eng/consumers/graph_builder.py) | Tested against a real Neo4j service in CI |
+| ✅ **Pipeline observability**<br><sub>CI-verified</sub> | FleetFlow: [run metrics, dbt source-freshness SLAs and Prometheus alerts](https://github.com/HuLaxx/FleetFlow/tree/main/data-engineering/observability) | Alert rules unit-tested with `promtool`; a stale → alert → recovered scenario runs against real dbt and Prometheus in CI |
+| 🟡 **Databricks**<br><sub>In code</sub> | FleetFlow: [Asset Bundle](https://github.com/HuLaxx/FleetFlow/blob/main/data-engineering/databricks/databricks.yml) and a [Databricks entry point](https://github.com/HuLaxx/FleetFlow/blob/main/data-engineering/spark/fleetflow_databricks.py) | Same Spark code tested in CI; not deployed (needs a Databricks workspace) |
+
+#### Machine learning & AI
+
+| Skill | Where it's built | What proves it |
+| --- | --- | --- |
+| ✅ **ML models & explainability**<br><sub>CI-verified</sub> | GraphGuard: [point-in-time ML baselines](https://github.com/HuLaxx/GraphGuard/tree/main/ml) and [SHAP explanations](https://github.com/HuLaxx/GraphGuard/blob/main/ml/explainability/shap_analysis.py) | Seeded synthetic baselines and SHAP latency (p50/p95) measured in CI |
+| ✅ **Model calibration & drift**<br><sub>CI-verified</sub> | GraphGuard: [calibration and drift checks](https://github.com/HuLaxx/GraphGuard/blob/main/tests/unit/test_synthetic_calibration_drift.py) | Synthetic calibration/drift suite passed on its PR |
+| ✅ **MLflow model registry & release gate**<br><sub>CI-verified</sub> | GraphGuard: [registry gate](https://github.com/HuLaxx/GraphGuard/blob/main/ml/registry/release_gate.py) with a [metric policy](https://github.com/HuLaxx/GraphGuard/blob/main/ml/registry/release_policy.json) | Clean model promoted to `champion` (PR-AUC 0.765); a model trained on shuffled labels is rejected (PR-AUC 0.138) and champion stays put |
+| ✅ **Time-series & forecasting**<br><sub>CI-verified</sub> | FleetFlow: chronological demand baselines on a held-out final week; [BCPD](https://github.com/HuLaxx/BCPD): Bayesian change-point detection (MSc dissertation topic) with signal-quality gates | Holdout evaluation and negative data tests in CI; BCPD quality gates pass |
+| ✅ **RAG & vector search (Qdrant)**<br><sub>CI-verified</sub> | Sentinance: [RAG service](https://github.com/HuLaxx/Sentinance/blob/main/apps/api/rag_service.py) and [retrieval evaluation](https://github.com/HuLaxx/Sentinance/blob/main/docs/RAG_RETRIEVAL_EVAL.md) | Real Qdrant, labelled synthetic corpus: recall@5 **0.979**, MRR **0.979** vs BM25 0.896 / 0.755; p95 search 13.5 ms; CI fails below 0.90 |
+| 🟡 **LLM agents (LangGraph)**<br><sub>In code</sub> | Sentinance: [market agent](https://github.com/HuLaxx/Sentinance/blob/main/apps/api/agent.py) and [evidence agent](https://github.com/HuLaxx/Sentinance/blob/main/apps/api/evidence_agent.py) built on LangGraph `StateGraph` | Deterministic 17-prompt golden test of tool use and refusals, plus provider-failure tests, in CI; no scored LLM-quality evaluation yet (needs a paid LLM API key) |
+
+#### Platform & delivery
+
+| Skill | Where it's built | What proves it |
+| --- | --- | --- |
+| ✅ **Terraform (AWS + Azure)**<br><sub>Validated</sub> | FleetFlow: [AWS analytics and lakehouse](https://github.com/HuLaxx/FleetFlow/tree/main/infra/terraform), [Azure API hosting](https://github.com/HuLaxx/FleetFlow/tree/main/infra/azure), [Azure lakehouse](https://github.com/HuLaxx/FleetFlow/tree/main/infra/azure-lakehouse) (ADLS Gen2, Databricks, Key Vault) | `fmt` and `validate` for every module in CI; never applied, to avoid cloud cost |
+| ✅ **Kubernetes**<br><sub>CI-verified</sub> | FleetFlow: [base manifests](https://github.com/HuLaxx/FleetFlow/tree/main/k8s/base) deployed via a [kind overlay](https://github.com/HuLaxx/FleetFlow/tree/main/k8s/overlays/kind-ci) with PostGIS and Kafka | Real cluster in CI: readiness through the Service, security headers, non-root read-only pods, self-healing after a pod is deleted |
+| ✅ **Docker**<br><sub>CI-verified</sub> | Sentinance: [API and web images](https://github.com/HuLaxx/Sentinance/tree/main/apps) | Both images build in CI on every pull request |
+| ✅ **CI/CD (GitHub Actions)**<br><sub>CI-verified</sub> | All four repos: tests, benchmarks and evidence on every pull request | Passing CI on `main` in all four repos |
+| ✅ **Browser end-to-end testing**<br><sub>CI-verified</sub> | GraphGuard analyst review, FleetFlow live tracking and Sentinance pages in real Chromium | Playwright/Chromium jobs in CI |
+
+
+<sub>✅ verified by an automated run · 🟡 in the code, automated proof in progress. These tables are updated as each project improvement is merged.</sub>
 
 
 ---
