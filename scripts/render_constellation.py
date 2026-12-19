@@ -88,18 +88,18 @@ def node_markup(project, metadata):
       <rect width="397" height="151" rx="17" fill="#111e35" stroke="{color}" stroke-opacity=".48" stroke-width="1.5"/>
       <rect width="5" height="151" rx="2.5" fill="{color}" opacity=".82"/>
       <rect x="19" y="17" width="28" height="25" rx="6" fill="{color}" fill-opacity=".16"/>
-      <text x="33" y="34" fill="{color}" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">{index}</text>
-      <text x="59" y="37" fill="#f4f7ff" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="bold" letter-spacing=".3">{name}</text>
+      <text x="33" y="34" fill="{color}" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle">{index}</text>
+      <text x="59" y="37" fill="#f4f7ff" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="bold" letter-spacing=".3">{name}</text>
       <circle cx="367" cy="29" r="5" fill="{color}">
         <animate attributeName="opacity" values=".3;1;.3" dur="3.5s" begin="{pulse_delay}s" repeatCount="indefinite"/>
       </circle>
-      <text x="19" y="65" fill="#acbdd7" font-family="monospace" font-size="12">{domain}</text>
-      <text x="19" y="87" fill="{color}" font-family="monospace" font-size="11" letter-spacing=".4">{specialty}</text>
-      <path d="M19 103H378" fill="none" stroke="#718baa" stroke-opacity=".3"/>
-      <text x="19" y="126" fill="#8da6c5" font-family="monospace" font-size="10">PRIMARY LANGUAGE</text>
-      <text x="19" y="143" fill="#d7e9ff" font-family="monospace" font-size="12">{language}</text>
-      <text x="201" y="126" fill="#8da6c5" font-family="monospace" font-size="10">LAST CODE PUSH</text>
-      <text x="201" y="143" fill="#d7e9ff" font-family="monospace" font-size="12">{pushed}</text>
+      <text x="19" y="67" fill="#c6d3e8" font-family="monospace" font-size="15">{domain}</text>
+      <text x="19" y="89" fill="{color}" font-family="monospace" font-size="14" letter-spacing=".3">{specialty}</text>
+      <path d="M19 102H378" fill="none" stroke="#718baa" stroke-opacity=".3"/>
+      <text x="19" y="122" fill="#a9bfdc" font-family="monospace" font-size="12">PRIMARY LANGUAGE</text>
+      <text x="19" y="142" fill="#e4f0ff" font-family="monospace" font-size="15">{language}</text>
+      <text x="201" y="122" fill="#a9bfdc" font-family="monospace" font-size="12">LAST CODE PUSH</text>
+      <text x="201" y="142" fill="#e4f0ff" font-family="monospace" font-size="15">{pushed}</text>
     </g>
     """
 
@@ -143,9 +143,9 @@ def render(projects, signals):
     </circle>
     <g>{"".join(stars)}</g>
     <path d="M0 68H1120" stroke="#536988" stroke-opacity=".38"/>
-    <text x="43" y="28" fill="#a7c4e4" font-family="monospace" font-size="12" letter-spacing="2">HULAX LABS  /  LIVING PROJECT CONSTELLATION</text>
-    <text x="43" y="49" fill="#81dfd4" font-family="monospace" font-size="11" letter-spacing=".9">REPO SIGNALS ARE REAL · LINKS OPEN THE FULL CASE STUDIES</text>
-    <text x="1074" y="43" fill="#82e7d7" text-anchor="end" font-family="monospace" font-size="12">04 PROJECTS</text>
+    <text x="43" y="30" fill="#c0d6ef" font-family="monospace" font-size="15" letter-spacing="1.5">HULAX LABS  /  LIVING PROJECT CONSTELLATION</text>
+    <text x="43" y="54" fill="#93e6dc" font-family="monospace" font-size="13" letter-spacing=".6">LANGUAGE AND LAST PUSH REFRESH DAILY FROM PUBLIC GITHUB DATA</text>
+    <text x="1074" y="44" fill="#93e6dc" text-anchor="end" font-family="monospace" font-size="15">04 PROJECTS</text>
     <g fill="none" stroke="url(#connections)" stroke-opacity=".65" stroke-width="2">
       <path id="p1" d="M478 264Q460 215 451 193" stroke-dasharray="6 11">
         <animate attributeName="stroke-dashoffset" values="0;-85" dur="9s" repeatCount="indefinite"/>
@@ -165,14 +165,14 @@ def render(projects, signals):
       <animateTransform attributeName="transform" type="rotate" from="0 560 300" to="360 560 300" dur="50s" repeatCount="indefinite"/>
     </circle>
     <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
-      <text x="560" y="281" fill="#a3eadd" font-family="monospace" font-size="11" letter-spacing="1">SHARED CORE</text>
+      <text x="560" y="279" fill="#b6f0e6" font-family="monospace" font-size="13" letter-spacing="1">SHARED CORE</text>
       <text x="560" y="308" fill="#f3fbff" font-size="27" font-weight="bold">HULAX</text>
-      <text x="560" y="330" fill="#abc0dc" font-size="12">ENGINEERING</text>
+      <text x="560" y="332" fill="#c3d3ea" font-size="14">ENGINEERING</text>
     </g>
     {node_svg}
     <path d="M35 524H1083" stroke="#6883a2" stroke-opacity=".48"/>
-    <text x="43" y="543" fill="#8ed5cf" font-family="monospace" font-size="11" letter-spacing=".7">SHARED SKILLS, NOT SOFTWARE DEPENDENCIES</text>
-    <text x="1075" y="543" fill="#a5bbd7" text-anchor="end" font-family="monospace" font-size="10">SYNCED {escape(synced)}</text>
+    <text x="43" y="546" fill="#a4e2dc" font-family="monospace" font-size="14" letter-spacing=".5">SHARED SKILLS, NOT SOFTWARE DEPENDENCIES</text>
+    <text x="1075" y="546" fill="#bccde6" text-anchor="end" font-family="monospace" font-size="13">SYNCED {escape(synced)}</text>
   </g>
 </svg>
 """
